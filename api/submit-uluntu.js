@@ -93,7 +93,7 @@ module.exports = async function handler(req, res) {
     // Header
     drawText('Star Medical Services', 22, true, rgb(0, 0.278, 0.561));
     yIdx -= 4;
-    drawText('Uluntu Medicare — Subscription Application', 14, true, rgb(0.573, 0.816, 0.314));
+    drawText('Uluntu Medicare — Application', 14, true, rgb(0.573, 0.816, 0.314));
     yIdx -= 4;
     drawText(`Date Submitted: ${new Date().toLocaleDateString('en-NA', { year: 'numeric', month: 'long', day: 'numeric' })}`, 10, false, rgb(0.4, 0.4, 0.4));
     yIdx -= 6;
@@ -101,8 +101,7 @@ module.exports = async function handler(req, res) {
 
     const sections = {
       '1. Plan Selection': [
-        ['Plan Type',         data.planType],
-        ['Payment Frequency', data.paymentFreq],
+        ['Plan Type', data.planType],
       ],
       '2. Principal Member Details': [
         ['Full Name',            `${data.firstName ?? ''} ${data.surname ?? ''}`],
@@ -265,10 +264,6 @@ module.exports = async function handler(req, res) {
                 <tr>
                   <td style="padding:10px 0;border-bottom:1px solid #f0f0f0;width:45%;color:#888;font-size:13px;">Plan Type</td>
                   <td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#222;font-size:13px;font-weight:600;">${data.planType ?? '—'}</td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#888;font-size:13px;">Payment Frequency</td>
-                  <td style="padding:10px 0;border-bottom:1px solid #f0f0f0;color:#222;font-size:13px;font-weight:600;">${data.paymentFreq ?? '—'}</td>
                 </tr>
                 <tr>
                   <td style="padding:10px 0;color:#888;font-size:13px;">Agreed to Terms</td>
