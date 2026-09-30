@@ -1,0 +1,320 @@
+/* Shared hero styles from the Uluntu page. */
+
+.uluntu-hero-v3 {
+  position: relative;
+  min-height: 100vh;
+  background: url("../images/Uluntuhero.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Sophisticated overlay: combines a dark vignette with a bottom-to-top gradient */
+.uluntu-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(0, 37, 80, 0.4) 0%,
+      rgba(0, 37, 80, 0.8) 100%
+    ),
+    linear-gradient(to top, rgba(0, 37, 80, 0.9) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.uluntu-hero-v3-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 120px 40px 80px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.uluntu-hero-content-center {
+  text-align: center;
+  color: #fff;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Eyebrow label — matches .section-label from the design system */
+.uluntu-hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(146, 208, 80);
+  margin-bottom: 16px;
+}
+
+.uluntu-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+}
+
+.uluntu-hero-title em {
+  font-style: italic;
+  color: rgb(146, 208, 80);
+}
+
+.uluntu-hero-price {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 800;
+  color: rgb(146, 208, 80);
+  line-height: 1;
+  margin-bottom: 24px;
+  letter-spacing: -0.03em;
+}
+
+.uluntu-hero-price span {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6);
+  font-family: var(--font-body);
+  margin-left: 4px;
+}
+
+.uluntu-hero-sub {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.75;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.uluntu-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 48px;
+  justify-content: center;
+}
+
+.uluntu-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 1);
+  backdrop-filter: blur(8px);
+}
+
+.uluntu-hero-ctas {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  justify-content: center;
+}
+
+.uluntu-cta-primary {
+  background: rgb(146, 208, 80) !important;
+  color: #fff !important;
+  font-size: 1.05rem;
+  padding: 16px 40px;
+  box-shadow: 0 8px 24px rgba(146, 208, 80, 0.35);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+}
+
+.uluntu-cta-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(146, 208, 80, 0.45);
+  background: rgb(126, 190, 60) !important;
+}
+
+.uluntu-cta-outline {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #fff !important;
+  border: 2px solid rgba(255, 255, 255, 0.4) !important;
+  font-size: 1.05rem;
+  padding: 16px 40px;
+  backdrop-filter: blur(8px);
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.uluntu-cta-outline:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-color: rgba(255, 255, 255, 0.7) !important;
+  transform: translateY(-3px);
+}
+
+.uluntu-hero-callnote {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .uluntu-hero-v3-inner {
+    padding: 110px 20px 60px;
+  }
+  .uluntu-hero-title {
+    font-size: clamp(2.2rem, 10vw, 3rem);
+  }
+  .uluntu-hero-price {
+    font-size: clamp(2.5rem, 12vw, 3.5rem);
+  }
+  .uluntu-hero-pills {
+    gap: 8px;
+  }
+  .uluntu-hero-pill {
+    padding: 6px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+/* The service pages share Uluntu's layout, changing only imagery and content. */
+.service-photo-hero--corporate {
+  background-image: url("../images/occupational-hero.webp");
+}
+.service-photo-hero--aesthetic {
+  background-image: url("../images/aesthetic-injectables.webp");
+}
+.service-photo-hero .uluntu-hero-content-center {
+  max-width: 960px;
+}
+.service-photo-hero .uluntu-hero-callnote a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.service-photo-hero .btn,
+.service-catalog .btn,
+.service-page .mobile-cta {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+.service-page .btn:focus-visible {
+  outline-color: #92d050;
+}
+.service-catalog {
+  padding: 80px 0;
+  background: linear-gradient(160deg, #f0f6ff 0%, #e8f4fc 100%);
+}
+.service-catalog-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.service-catalog-heading .section-label {
+  justify-content: center;
+}
+.service-catalog-heading .section-title {
+  color: #00478f;
+}
+.service-catalog-heading .section-subtitle {
+  margin: 0 auto;
+}
+.service-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.workplace-service-group ul {
+  margin: 20px 0 0;
+}
+.workplace-service-group li {
+  display: grid;
+  grid-template-columns: 6px 1fr;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid #e2ebf4;
+  color: #4a6080;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+.workplace-service-group li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #92d050;
+}
+.service-treatment {
+  padding: 0;
+  overflow: hidden;
+}
+.service-treatment img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.service-treatment-caption {
+  padding: 28px;
+}
+.service-treatment-caption h3 {
+  margin: 0;
+}
+.service-imagery-note {
+  margin-top: 20px;
+  text-align: center;
+  color: #4a6080;
+  font-size: 0.8rem;
+}
+.service-catalog-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin-top: 48px;
+  scroll-margin-top: 112px;
+}
+.service-email {
+  color: #00478f;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 960px) {
+  .service-catalog-grid {
+    gap: 18px;
+  }
+  .workplace-service-group {
+    padding: 28px 22px;
+  }
+}
+@media (max-width: 760px) {
+  .service-catalog {
+    padding: 56px 0;
+  }
+  .service-catalog-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .service-catalog-heading {
+    margin-bottom: 32px;
+  }
+  .service-catalog .btn {
+    padding: 16px 28px;
+  }
+}

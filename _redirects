@@ -5,5 +5,11 @@
 /uluntu-medicare    /uluntu-medicare.html   200
 /uluntu-medicare/   /uluntu-medicare.html   200
 
+/occupational-medicine    /occupational-medicine.html   200
+/occupational-medicine/   /occupational-medicine.html   200
+/aesthetic-medicine       /aesthetic-medicine.html      200
+/aesthetic-medicine/      /aesthetic-medicine.html      200
+/images/uluntu-application-form.pdf /?enquiry=uluntu#contact 301!
+
 # Optional: Catch-all to redirect 404s to home (uncomment if desired)
 # /*   /index.html   404

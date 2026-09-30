@@ -117,7 +117,7 @@ module.exports = async function handler(req, res) {
     // ─── Send email ───────────────────────────────────────────────────────────
     const result = await resend.emails.send({
       from:    'Starmed Forms <forms@forms.starmednamibia.com>',
-      to:      ['starmedicalservices@iway.na'],
+      to:      ['info@starmednamibia.com'],
       subject: `New Appointment Request — ${data.name ?? ''} ${data.surname ?? ''}`,
       html:    htmlBody,
     });

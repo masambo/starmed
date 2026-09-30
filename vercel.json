@@ -1,5 +1,12 @@
 {
   "outputDirectory": ".",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/images/uluntu-application-form.pdf",
+      "destination": "/?enquiry=uluntu#contact",
+      "permanent": true
+    }
+  ]
 }

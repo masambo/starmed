@@ -1,16 +1,26 @@
-# React + Vite
+# Star Medical Services
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Static HTML/CSS website with TypeScript interactions and Vercel serverless email forms. Official website: https://starmednamibia.com.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Run `npm install`, `npm run build`, then `npm run dev`. The local static server previews the pages; form delivery requires the Vercel runtime and `RESEND_API_KEY`.
 
-## React Compiler
+Run `npm test` for enquiry validation, recipient routing and delivery error tests. These tests mock Resend and do not send email.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Pages and enquiries
 
-## Expanding the ESLint configuration
+- `/`: homepage with the expanded Our Services section and one shared Appointments & Enquiries form at `#contact`.
+- `/occupational-medicine`: Occupational Medicine & Corporate Wellness information.
+- `/uluntu-medicare`: N$250 pay-per-consult care information.
+- `/aesthetic-medicine`: aesthetic treatment information. No branch is specified, as requested.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+All service enquiry and booking buttons lead to the shared homepage form. The `enquiry` query parameter preselects `appointment`, `corporate`, `uluntu` or `aesthetic`; visitors can change the selection in the form. Only applicable appointment or company fields are shown and submitted.
+
+The shared form uses `/api/submit-enquiry`. All requests go to `info@starmednamibia.com` with a subject identifying the request type. Email is sent from the existing verified-sender identity `forms@forms.starmednamibia.com`; keep that domain verified in Resend and configure `RESEND_API_KEY` in Vercel. A successful submission means Resend accepted the email, not that a booking is confirmed. The legacy appointment endpoint remains available for cached pages and uses the same recipient.
+
+The old subscription application endpoint returns HTTP 410. The old application PDF URL redirects to the shared homepage form with Uluntu selected. The original PDF remains in the repository as an existing asset, but is no longer linked from the website.
+
+Vercel uses clean URLs and runs `npm run build` to generate `dist/`. `_redirects` includes the static routes for Netlify; email APIs require the Vercel runtime.
+
+Generated aesthetic assets and their prompts are documented in `images/GENERATED-ASSETS.md`. All assets used by the pages are stored locally.

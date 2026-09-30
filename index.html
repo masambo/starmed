@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="images/STAR Medical Services logo design.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Star Medical Services — The People's Practice. Affordable, accessible healthcare for every Namibian since 2009. Uluntu Medicare from N$250 per consultation." />
+    <meta name="description" content="Star Medical Services — The People's Practice. Primary healthcare, Occupational Medicine &amp; Corporate Wellness, Uluntu and Aesthetic Medicine in Namibia. Uluntu Medicare at N$250 per consultation." />
     <meta name="keywords" content="affordable healthcare Namibia, doctor consultation Windhoek, medical clinic Katutura, Uluntu Medicare, Star Medical Services, primary healthcare" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://starmednamibia.com/" />
     
     <!-- Open Graph Data -->
     <meta property="og:title" content="Star Medical Services — The People's Practice" />
-    <meta property="og:description" content="Affordable, accessible healthcare for every Namibian since 2009." />
+    <meta property="og:description" content="Primary healthcare, Occupational Medicine &amp; Corporate Wellness, Uluntu and Aesthetic Medicine in Namibia." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://starmednamibia.com/" />
     <meta property="og:image" content="https://starmednamibia.com/images/Starmed-Auspansplatz.jpg" />
@@ -19,7 +19,7 @@
     <!-- Twitter Card Data -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Star Medical Services — The People's Practice" />
-    <meta name="twitter:description" content="Affordable, accessible healthcare for every Namibian since 2009." />
+    <meta name="twitter:description" content="Primary healthcare, Occupational Medicine &amp; Corporate Wellness, Uluntu and Aesthetic Medicine in Namibia." />
     <meta name="twitter:image" content="https://starmednamibia.com/images/Starmed-Auspansplatz.jpg" />
 
     <!-- Structured Data (JSON-LD) -->
@@ -28,7 +28,7 @@
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Star Medical Services",
-      "description": "Affordable, accessible healthcare for every Namibian since 2009.",
+      "description": "Primary healthcare, Occupational Medicine & Corporate Wellness, Uluntu and Aesthetic Medicine in Namibia.",
       "url": "https://starmednamibia.com",
       "logo": "https://starmednamibia.com/images/STAR%20Medical%20Services%20logo%20design.png",
       "image": "https://starmednamibia.com/images/Starmed-Auspansplatz.jpg",
@@ -54,6 +54,7 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="minimax.css" />
     <title>Star Medical Services — The People's Practice</title>
+    <link rel="stylesheet" href="css/services.css" />
   </head>
   <body>
     <!-- ════════════════════════════════════════════
@@ -73,7 +74,7 @@
             <a href="#hero" class="nav-pill-link nav-pill-link--active">Home</a>
             <a href="#about" class="nav-pill-link">About</a>
             <a href="#services" class="nav-pill-link">Services</a>
-            <a href="uluntu-medicare.html" class="nav-pill-link">Community Projects</a>
+            <a href="uluntu-medicare.html" class="nav-pill-link">Uluntu</a>
             <a href="#locations" class="nav-pill-link">Locations</a>
             <a href="#contact" class="nav-pill-link">Contact</a>
           </div>
@@ -97,7 +98,7 @@
           >
           <a href="#about" class="mobile-nav-link">About</a>
           <a href="#services" class="mobile-nav-link">Services</a>
-          <a href="uluntu-medicare.html" class="mobile-nav-link">Community Projects</a>
+          <a href="uluntu-medicare.html" class="mobile-nav-link">Uluntu</a>
           <a href="#locations" class="mobile-nav-link">Locations</a>
           <a href="#contact" class="mobile-nav-link">Contact</a>
           <a href="#contact" class="btn btn-primary mobile-cta"
@@ -383,11 +384,9 @@
             </p>
           </div>
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div
-              class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white"
-            >
+            <div id="primary-healthcare" class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white">
               <div class="w-16 h-16 mb-4">
-                <img src="images/Primary-health.png" alt="Primary Healthcare" class="w-full h-full object-contain" />
+                <img src="images/Primary-health.png" alt="" class="w-full h-full object-contain" />
               </div>
               <h3 class="text-xl font-bold mb-3" style="color: rgb(0, 71, 143)">
                 Primary Healthcare
@@ -396,23 +395,26 @@
                 Diagnosis, treatment, and ongoing care for everyday health needs
                 including children, ante-natal care, and men's health.
               </p>
+              <a class="service-link" href="#contact">Book a Primary Healthcare Appointment →</a>
             </div>
 
             <div
               class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white"
             >
               <div class="w-16 h-16 mb-4">
-                <img src="images/corparate-health.png" alt="Corporate Healthcare" class="w-full h-full object-contain" />
+                <img src="images/occupational-icon.png" alt="Occupational Medicine &amp; Corporate Wellness" class="w-full h-full object-contain" />
               </div>
               <h3 class="text-xl font-bold mb-3" style="color: rgb(0, 71, 143)">
-                Corporate Healthcare
+                Occupational Medicine &amp; Corporate Wellness
               </h3>
               <p class="" style="color: rgb(89, 89, 89)">
-                Tailored healthcare solutions for companies and employees. Keep
-                your workforce healthy and productive.
+                Medical assessments, workplace health services and employee wellness programmes tailored to your organisation.
               </p>
+              <div class="service-links"><a class="service-link" href="occupational-medicine.html">Explore Occupational Medicine →</a><a class="service-link" href="index.html?enquiry=corporate#contact">Request a Corporate Quote →</a></div>
             </div>
-            <div
+            <div class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white"><div class="w-16 h-16 mb-4"><img src="images/Uluntu-logo.png" alt="" class="w-full h-full object-contain" loading="lazy"></div><h3 class="text-xl font-bold mb-3" style="color:rgb(0,71,143)">Uluntu</h3><p style="color:rgb(89,89,89)">N$250 per consultation. Affordable primary care with access to selected essential medicines prescribed by Star Medical where applicable.</p><a class="service-link" href="uluntu-medicare.html">Learn More About Uluntu →</a></div>
+<div class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white"><div class="w-16 h-16 mb-4"><img src="images/aesthetic-icon.png" alt="" class="w-full h-full object-contain" loading="lazy"></div><h3 class="text-xl font-bold mb-3" style="color:rgb(0,71,143)">Aesthetic Medicine</h3><p style="color:rgb(89,89,89)">Explore injectables, PRP / hair restoration and skin treatments through a personalised aesthetic consultation.</p><div class="service-links"><a class="service-link" href="aesthetic-medicine.html">Explore Aesthetic Medicine →</a><a class="service-link" href="index.html?enquiry=aesthetic#contact">Book an Aesthetic Consultation →</a></div></div>
+<div
               class="p-8 rounded-2xl transition shadow-lg hover:shadow-xl bg-white"
             >
               <div class="w-16 h-16 mb-4">
@@ -464,14 +466,14 @@
                   Get access to quality primary healthcare for only
                   <span class="font-bold text-2xl ml-1" style="color: rgb(146, 208, 80);"
                     >N$250 per consultation</span
-                  >. No hidden fees, no complicated processes. Just the care you deserve.
+                  >. Pay per visit, with access to selected essential medicines prescribed by Star Medical where applicable. Uluntu is not a subscription.
                 </p>
                 <div style="width: 60px; height: 3px; background-color: rgb(146, 208, 80); margin: 0 auto 32px auto; border-radius: 2px;"></div>
 
                 <h3 class="text-2xl font-bold mb-8 text-white">
                   What You Get
                 </h3>
-                <div class="gap-4 gap-y-6 mb-12 text-left max-w-2xl mx-auto" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+                <div class="uluntu-benefits gap-4 gap-y-6 mb-12 text-left max-w-2xl mx-auto" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
                   <div class="flex items-center space-x-4 bg-white/5 rounded-xl p-4 border border-white/10 hover:bg-white/10 transition-colors">
                     <div
                       class="w-10 h-10 rounded-full flex items-center justify-center shrink-0"
@@ -492,7 +494,7 @@
                       </svg>
                     </div>
                     <span class="font-medium text-white shadow-sm"
-                      >12 consultations per year</span
+                      >Pay per consultation</span
                     >
                   </div>
                   <div class="flex items-center space-x-4 bg-white/5 rounded-xl p-4 border border-white/10 hover:bg-white/10 transition-colors">
@@ -515,7 +517,7 @@
                       </svg>
                     </div>
                     <span class="font-medium text-white shadow-sm"
-                      >Access to essential medications</span
+                      >Selected essential medicines, where applicable</span
                     >
                   </div>
                   <div class="flex items-center space-x-4 bg-white/5 rounded-xl p-4 border border-white/10 hover:bg-white/10 transition-colors">
@@ -538,7 +540,7 @@
                       </svg>
                     </div>
                     <span class="font-medium text-white shadow-sm"
-                      >Continuous care & follow-up</span
+                      >Affordable primary healthcare</span
                     >
                   </div>
                   <div class="flex items-center space-x-4 bg-white/5 rounded-xl p-4 border border-white/10 hover:bg-white/10 transition-colors">
@@ -613,7 +615,7 @@
                     class="px-8 sm:px-10 py-4 rounded-full font-bold text-white text-lg transition hover:scale-105 drop-shadow-xl flex items-center justify-center gap-3"
                     style="background-color: rgb(146, 208, 80);"
                   >
-                    Join Uluntu Medicare
+                    Learn More About Uluntu
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
                   </a>
                 </div>
@@ -1072,9 +1074,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid lg:grid-cols-2 gap-16">
             <div class="text-white">
-              <h2 class="text-4xl font-bold mb-6">Book an Appointment</h2>
+              <h2 class="text-4xl font-bold mb-6">Appointments &amp; Enquiries</h2>
               <p class="text-blue-200 mb-8 text-lg">
-                Ready to see one of our doctors? Fill in your details and we'll confirm your appointment. Walk-ins also welcome at all branches.
+                Choose your appointment or enquiry type and send us your details. Our team will get in touch to help.
               </p>
               <div class="space-y-6">
                 <div class="flex items-center space-x-4">
@@ -1140,8 +1142,7 @@
                   <div>
                     <div class="text-sm text-blue-200">Email</div>
                     <div class="text-lg">
-                      <a href="mailto:starmedicalservices@iway.na" style="color:inherit;text-decoration:none;">starmedicalservices@iway.na</a><br>
-                      <a href="mailto:appointments@starmednamibia.com" style="color:inherit;text-decoration:none;">appointments@starmednamibia.com</a>
+                      <a href="mailto:info@starmednamibia.com" style="color:inherit;text-decoration:none;">info@starmednamibia.com</a>
                     </div>
                   </div>
                 </div>
@@ -1154,150 +1155,31 @@
                   <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                 </div>
                 <h3 class="text-2xl font-bold" style="color: rgb(0, 71, 143)">
-                  Book an Appointment
+                  Appointments &amp; Enquiries
                 </h3>
               </div>
-              <p style="color:rgb(120,120,120);font-size:0.875rem;margin-bottom:24px;">We'll call you to confirm your booking within a few hours.</p>
-              <form class="space-y-4" id="appointment-form">
-                <!-- Name & Surname row -->
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
-                  <div>
-                    <label class="block text-sm font-medium mb-2" style="color:rgb(89,89,89);">Name <span style="color:rgb(220,50,50);">*</span></label>
-                    <input
-                      type="text"
-                      id="appt-name"
-                      name="name"
-                      required
-                      class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"
-                      placeholder="First name"
-                    />
-                  </div>
-                  <div>
-                    <label class="block text-sm font-medium mb-2" style="color:rgb(89,89,89);">Surname <span style="color:rgb(220,50,50);">*</span></label>
-                    <input
-                      type="text"
-                      id="appt-surname"
-                      name="surname"
-                      required
-                      class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"
-                      placeholder="Last name"
-                    />
-                  </div>
-                </div>
-                <!-- Medical Aid -->
-                <div>
-                  <label class="block text-sm font-medium mb-2" style="color:rgb(89,89,89);">Medical Aid (if any)</label>
-                  <input
-                    type="text"
-                    id="appt-medical-aid"
-                    name="medical_aid"
-                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"
-                    placeholder="e.g. PSEMAS, NHP, Methealth (leave blank if none)"
-                  />
-                </div>
-                <!-- First Visit -->
-                <div>
-                  <label class="block text-sm font-medium mb-2" style="color:rgb(89,89,89);">Is this your first visit? <span style="color:rgb(220,50,50);">*</span></label>
-                  <div style="display:flex;gap:24px;margin-top:4px;">
-                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.9375rem;color:rgb(60,60,60);">
-                      <input type="radio" id="appt-first-yes" name="first_visit" value="yes" required
-                        style="accent-color:rgb(0,71,143);width:18px;height:18px;cursor:pointer;"
-                      />
-                      Yes, first time
-                    </label>
-                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.9375rem;color:rgb(60,60,60);">
-                      <input type="radio" id="appt-first-no" name="first_visit" value="no"
-                        style="accent-color:rgb(0,71,143);width:18px;height:18px;cursor:pointer;"
-                      />
-                      No, returning patient
-                    </label>
-                  </div>
-                </div>
-                <!-- Contact Number -->
-                <div>
-                  <label class="block text-sm font-medium mb-2" style="color:rgb(89,89,89);">Contact Number <span style="color:rgb(220,50,50);">*</span></label>
-                  <input
-                    type="tel"
-                    id="appt-contact"
-                    name="contact_number"
-                    required
-                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"
-                    placeholder="e.g. 081 234 5678"
-                  />
-                </div>
-                <!-- Submit -->
-                <button
-                  type="submit"
-                  id="appt-submit-btn"
-                  class="w-full py-4 rounded-full font-semibold text-white text-lg transition"
-                  style="background-color:rgb(146,208,80);display:flex;align-items:center;justify-content:center;gap:10px;"
-                  onmouseover="this.style.backgroundColor='rgb(120,180,60)'"
-                  onmouseout="this.style.backgroundColor='rgb(146,208,80)'"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="9" y1="16" x2="15" y2="16"/></svg>
-                  Confirm Appointment
-                </button>
-              </form>
-              
-              <!-- Success Message -->
-              <div id="appt-success" style="display:none;background:linear-gradient(135deg,#f0f9f4 0%,#e6f7ee 100%);border:1.5px solid #92D050;border-radius:20px;overflow:hidden;margin-top:20px;text-align:center;">
-                <div style="position:relative;background:linear-gradient(135deg,rgb(0,71,143) 0%,rgb(0,54,110) 100%);padding:28px 24px 0;display:flex;flex-direction:column;align-items:center;">
-                  <img src="images/meekarthalf.png" alt="Success" style="height:160px;width:auto;object-fit:contain;display:block;margin:0 auto;" />
-                </div>
-                <div style="padding:24px 28px 28px;">
-                  <div style="display:inline-flex;align-items:center;gap:8px;background:rgb(146,208,80);color:white;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 14px;border-radius:999px;margin-bottom:14px;">
-                    ✓ Confirmed
-                  </div>
-                  <h3 style="font-size:1.4rem;font-weight:800;color:rgb(0,71,143);margin:0 0 10px;">Appointment Requested!</h3>
-                  <p style="color:rgb(89,89,89);font-size:0.92rem;line-height:1.6;margin:0 0 6px;">Thank you! We will call you within a few hours to confirm your booking.</p>
-                  <p style="color:rgb(146,208,80);font-size:0.85rem;font-weight:600;margin:0;">The People's Practice, here for you.</p>
-                </div>
-              </div>
-
-              <!-- Appointment Form Script -->
-              <script>
-                document.getElementById('appointment-form').addEventListener('submit', async function(e) {
-                  e.preventDefault();
-                  const form = this;
-                  const submitBtn = document.getElementById('appt-submit-btn');
-                  const successMsg = document.getElementById('appt-success');
-                  const originalText = submitBtn.innerHTML;
-
-                  // Collect data
-                  const formData = new FormData(form);
-                  const obj = {};
-                  formData.forEach((value, key) => obj[key] = value);
-
-                  // Set loading state
-                  submitBtn.innerHTML = 'Sending...';
-                  submitBtn.disabled = true;
-                  submitBtn.style.opacity = '0.7';
-
-                  try {
-                    const response = await fetch('/api/submit-appointment', {
-                      method: 'POST',
-                      headers: { 'Content-Type': 'application/json' },
-                      body: JSON.stringify(obj),
-                    });
-
-                    if (!response.ok) {
-                      const resData = await response.json();
-                      throw new Error(resData.error?.message || resData.error || 'Failed to submit.');
-                    }
-
-                    // Success
-                    form.reset();
-                    form.style.display = 'none';
-                    successMsg.style.display = 'block';
-                  } catch (err) {
-                    alert('Error: ' + err.message + '\\n\\nPlease email us directly at info@starmednamibia.com');
-                  } finally {
-                    submitBtn.innerHTML = originalText;
-                    submitBtn.disabled = false;
-                    submitBtn.style.opacity = '1';
-                  }
-                });
-              </script>
+              <p style="color:rgb(120,120,120);font-size:0.875rem;margin-bottom:24px;">Select a request type, then fill in your details below.</p>
+              <form class="enquiry-form enquiry-form--shared" id="appointment-form" method="post" action="/api/submit-enquiry" data-enquiry-form data-contact-email="info@starmednamibia.com">
+  <div class="form-group"><label for="enquiry-type">Request type *</label><select id="enquiry-type" name="enquiry_type" required aria-controls="patient-fields corporate-fields"><option value="">Select an appointment or enquiry</option><option value="appointment">Book an Appointment</option><option value="corporate">Request a Corporate Quote</option><option value="uluntu">Uluntu Enquiry</option><option value="aesthetic">Book an Aesthetic Consultation</option></select></div>
+  <div class="enquiry-form-row"><div class="form-group"><label for="enquiry-name">Name *</label><input type="text" id="enquiry-name" name="name" maxlength="120" autocomplete="given-name" required></div><div class="form-group"><label for="enquiry-surname">Surname *</label><input type="text" id="enquiry-surname" name="surname" maxlength="120" autocomplete="family-name" required></div></div>
+  <div class="enquiry-form-row"><div class="form-group"><label for="enquiry-phone">Contact number *</label><input type="tel" id="enquiry-phone" name="phone" maxlength="40" autocomplete="tel" required></div><div class="form-group"><label for="enquiry-email">Email address *</label><input type="email" id="enquiry-email" name="email" maxlength="254" autocomplete="email" required></div></div>
+  <fieldset id="patient-fields" data-request-fields="appointment aesthetic" hidden disabled>
+    <legend class="service-kicker">Appointment details</legend>
+    <div class="form-group"><label for="enquiry-medical_aid">Medical aid (optional)</label><input type="text" id="enquiry-medical_aid" name="medical_aid" maxlength="160" autocomplete="off" ></div>
+    <div class="form-group"><label for="enquiry-first-visit">Is this your first visit? *</label><select id="enquiry-first-visit" name="first_visit" required><option value="">Please select</option><option value="yes">Yes, first time</option><option value="no">No, returning patient</option></select></div>
+  </fieldset>
+  <fieldset id="corporate-fields" data-request-fields="corporate" hidden disabled>
+    <legend class="service-kicker">Your organisation</legend>
+    <div class="form-group"><label for="enquiry-company">Company name *</label><input type="text" id="enquiry-company" name="company" maxlength="160" autocomplete="organization" required></div>
+    <div class="form-group"><label for="enquiry-employees">Number of employees (optional)</label><input type="number" id="enquiry-employees" name="employees" min="1" max="9999999" step="1"></div>
+  </fieldset>
+  <div class="form-group"><label for="enquiry-message">How can we help? *</label><textarea id="enquiry-message" name="message" rows="4" maxlength="3000" required aria-describedby="enquiry-message-note"></textarea><p class="service-note" id="enquiry-message-note">Tell us about your request. Medical records are not needed here.</p></div>
+  <div class="enquiry-honeypot" aria-hidden="true"><label for="enquiry-website">Leave this field empty</label><input id="enquiry-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <label class="consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to Star Medical using these details to respond to my request. *</span></label>
+  <button class="btn btn-primary" type="submit">Send Request</button>
+  <div class="enquiry-status" role="status" aria-live="polite" aria-atomic="true" data-enquiry-status></div>
+  <noscript><p>Please email <a href="mailto:info@starmednamibia.com">info@starmednamibia.com</a> to send your request.</p></noscript>
+</form>
             </div>
           </div>
         </div>
@@ -1346,7 +1228,7 @@
             <div class="footer-links">
               <a href="#hero">Home</a>
               <a href="#about">About Us</a>
-              <a href="#services">Services</a>
+              <a href="#services">Services</a><a href="occupational-medicine.html">Occupational Medicine &amp; Corporate Wellness</a><a href="aesthetic-medicine.html">Aesthetic Medicine</a>
               <a href="uluntu-medicare.html">Uluntu Medicare</a>
               <a href="#locations">Locations</a>
               <a href="#testimonials">Testimonials</a>
@@ -1404,9 +1286,6 @@
             <div class="footer-contact-item">
               <i data-lucide="mail" style="width: 16px; height: 16px"></i>
               <div>
-                <a href="mailto:starmedicalservices@iway.na"
-                  >starmedicalservices@iway.na</a
-                ><br />
                 <a href="mailto:info@starmednamibia.com"
                   >info@starmednamibia.com</a
                 >
@@ -1473,6 +1352,7 @@
       lucide.createIcons();
     </script>
     <script type="module" src="dist/main.js"></script>
+    <script type="module" src="dist/enquiry.js"></script>
 
     <!-- Facilities Image Shuffler -->
     <script>

@@ -1,0 +1,244 @@
+/* Service additions: retain the existing Star Medical palette and components. */
+#contact .grid > * {
+  min-width: 0;
+}
+#contact a[href^="mailto:"],
+.footer a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+#primary-healthcare {
+  scroll-margin-top: 112px;
+}
+.service-link {
+  display: inline-block;
+  color: #00478f;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 20px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.service-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.service-kicker {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #00478f;
+  font-weight: 700;
+}
+.service-section {
+  padding: 72px 0;
+}
+.service-section--tint {
+  background: #e8f4fc;
+}
+.service-section h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: #00478f;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+.service-section-lead {
+  color: #4a6080;
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+.service-detail-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.service-detail-card {
+  border: 1px solid #d8e4f0;
+  border-radius: 16px;
+  padding: 28px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+.service-detail-card h3 {
+  color: #00478f;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.service-detail-card p {
+  color: #4a6080;
+  font-size: 0.96rem;
+}
+.service-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.service-actions .btn,
+.enquiry-form .btn {
+  white-space: normal;
+  text-align: center;
+}
+.service-note {
+  font-size: 0.875rem;
+  color: #4a6080;
+  margin-top: 20px;
+}
+.enquiry-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: start;
+}
+.enquiry-form {
+  background: #fff;
+  padding: 32px;
+  border: 1px solid #d8e4f0;
+  border-radius: 24px;
+  box-shadow: var(--shadow-md);
+}
+.enquiry-form .form-group {
+  margin-bottom: 18px;
+}
+.enquiry-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.enquiry-form label {
+  line-height: 1.5;
+}
+.enquiry-form .consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.875rem;
+  margin-bottom: 20px;
+}
+.enquiry-form .consent-label input {
+  margin-top: 5px;
+  accent-color: #00478f;
+}
+.enquiry-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.enquiry-status:not(:empty) {
+  margin-top: 20px;
+  padding: 16px;
+  background: #eef7e6;
+  color: #285900;
+  border-radius: 12px;
+}
+.enquiry-status[data-state="error"] {
+  color: #912929;
+  background: #fff1f1;
+}
+.enquiry-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.enquiry-form.enquiry-form--shared {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.enquiry-form--shared fieldset {
+  border: 0;
+  min-width: 0;
+  padding: 0;
+}
+.enquiry-form--shared fieldset[hidden] {
+  display: none;
+}
+.enquiry-form--shared legend {
+  margin-bottom: 16px;
+}
+.enquiry-form--shared .btn {
+  width: 100%;
+  background: rgb(146, 208, 80);
+}
+.enquiry-form--shared .btn:hover {
+  background: rgb(120, 180, 60);
+}
+.uluntu-price-line {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  color: #92d050;
+  margin-bottom: 20px;
+}
+.uluntu-price-line span {
+  font-size: 1rem;
+  color: white;
+}
+.uluntu-facts {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.uluntu-facts th,
+.uluntu-facts td {
+  padding: 20px 24px;
+  text-align: left;
+  border-bottom: 1px solid #d8e4f0;
+}
+.uluntu-facts th {
+  color: #00478f;
+  width: 30%;
+}
+.uluntu-benefits {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+:where(.service-link, .btn):focus-visible {
+  outline: 3px solid #00478f;
+  outline-offset: 4px;
+}
+@media (max-width: 1024px) {
+  .service-detail-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .service-section {
+    padding: 40px 0;
+  }
+  .service-detail-cards,
+  .enquiry-layout,
+  .enquiry-form-row {
+    grid-template-columns: 1fr;
+  }
+  .enquiry-form {
+    padding: 24px 20px;
+  }
+  .enquiry-form-row {
+    gap: 0;
+  }
+  .uluntu-benefits {
+    grid-template-columns: 1fr !important;
+  }
+  .uluntu-facts th,
+  .uluntu-facts td {
+    padding: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Star Medical Services — The People's Practice",
   "scripts": {
+    "test": "node --test tests/*.test.cjs",
     "build": "tsc",
     "watch": "tsc --watch",
     "dev": "npx live-server --port=3000 --no-browser"
