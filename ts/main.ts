@@ -1,187 +1,106 @@
-/**
- * Star Medical Services — Main TypeScript
- * Handles: Navbar, Scroll Reveal, Animated Counters, Contact Form, Scroll-to-Top
- */
+/** Shared navigation and restrained motion for Star Medical's editorial pages. */
 export {};
 
-// ── Navbar scroll & mobile drawer ──
-function initNavbar(): void {
-  const navbar = document.getElementById('main-nav');
-  const hamburger = document.getElementById('hamburger-btn');
-  const drawer = document.getElementById('mobile-nav-drawer');
+const header = document.getElementById("main-nav");
+const toggle = document.getElementById(
+  "hamburger-btn",
+) as HTMLButtonElement | null;
+const menu = document.getElementById("mobile-nav-drawer");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+function closeMenu(restoreFocus = false): void {
+  if (!menu || !toggle) return;
+  menu.hidden = true;
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-label", "Open navigation");
+  if (restoreFocus) toggle.focus();
+}
+toggle?.addEventListener("click", () => {
+  if (!menu) return;
+  const open = toggle.getAttribute("aria-expanded") !== "true";
+  menu.hidden = !open;
+  toggle.setAttribute("aria-expanded", String(open));
+  toggle.setAttribute(
+    "aria-label",
+    open ? "Close navigation" : "Open navigation",
+  );
+});
+menu
+  ?.querySelectorAll("a")
+  .forEach((link) => link.addEventListener("click", () => closeMenu()));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menu && !menu.hidden) closeMenu(true);
+});
+document.addEventListener("click", (event) => {
+  if (menu && !menu.hidden && !header?.contains(event.target as Node))
+    closeMenu();
+});
+const desktop = window.matchMedia("(min-width: 851px)");
+desktop.addEventListener("change", (event) => {
+  if (event.matches) closeMenu();
+});
+function updateHeader(): void {
+  header?.classList.toggle("scrolled", window.scrollY > 12);
+}
+window.addEventListener("scroll", updateHeader, { passive: true });
+updateHeader();
 
-  window.addEventListener('scroll', () => {
-    if (navbar) {
-      if (window.scrollY > 60) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    }
-  });
-
-  hamburger?.addEventListener('click', () => {
-    const isOpen = hamburger.classList.toggle('is-open');
-    drawer?.classList.toggle('is-open', isOpen);
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  });
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-seen");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12 },
+  );
+  if (!reducedMotion.matches)
+    document
+      .querySelectorAll(".care-item")
+      .forEach((item) => observer.observe(item));
 }
 
-// ── Smooth scroll for anchor links ──
-function initSmoothScroll(): void {
-  const hamburger = document.getElementById('hamburger-btn');
-  const drawer = document.getElementById('mobile-nav-drawer');
-
-  document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      // Always close mobile drawer if it's a mobile link
-      if (link.classList.contains('mobile-nav-link') || link.closest('#mobile-nav-drawer')) {
-        hamburger?.classList.remove('is-open');
-        drawer?.classList.remove('is-open');
-        document.body.style.overflow = '';
-      }
-      
-      const href = link.getAttribute('href');
-      if (!href || href === '#') return;
-      
-      try {
-        const target = document.querySelector(href);
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      } catch(err) {
-        // Invalid selector, do nothing and let default navigation occur
-      }
+// Native details remain usable without JavaScript. Only the selected photograph changes.
+const photo = document.getElementById(
+  "clinic-photo",
+) as HTMLImageElement | null;
+const caption = document.getElementById("clinic-caption");
+const clinics = document.querySelectorAll<HTMLDetailsElement>("[data-clinic]");
+let photoVersion = 0;
+clinics.forEach((clinic) =>
+  clinic.addEventListener("toggle", () => {
+    if (!clinic.open || !photo) return;
+    clinics.forEach((other) => {
+      if (other !== clinic) other.open = false;
     });
-  });
-}
-
-// ── ScrollSpy for Navbar Links ──
-function initScrollSpy(): void {
-  const sections = document.querySelectorAll('section[id], div[id="hero"]');
-  const navLinks = document.querySelectorAll('.nav-pill-link, .mobile-nav-link');
-
-  // We observe a thin slice of the top area of the screen to detect which section we are in
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(link => {
-          const href = link.getAttribute('href');
-          // Only process internal hashes
-          if (href && href.startsWith('#')) {
-            link.classList.remove('nav-pill-link--active', 'mobile-nav-link--active');
-            if (href === `#${entry.target.id}`) {
-              if (link.classList.contains('nav-pill-link')) {
-                link.classList.add('nav-pill-link--active');
-              }
-              if (link.classList.contains('mobile-nav-link')) {
-                link.classList.add('mobile-nav-link--active');
-              }
-            }
-          }
+    const id = clinic.dataset.clinic!;
+    const name = clinic.querySelector("summary")!.textContent!.trim();
+    const version = ++photoVersion;
+    const next = new Image();
+    next.onload = () => {
+      if (version !== photoVersion) return;
+      photo.src = next.src;
+      photo.alt = `Star Medical ${name} practice`;
+      if (caption)
+        caption.textContent = `${name} · ${["ongwediva", "oshakati"].includes(id) ? "Northern Namibia" : "Windhoek"}`;
+      if (!reducedMotion.matches)
+        photo.animate([{ opacity: 0.55 }, { opacity: 1 }], {
+          duration: 450,
+          easing: "ease-out",
         });
-      }
-    });
-  }, { rootMargin: '-100px 0px -60% 0px' });
+    };
+    next.src = `images/clinic-${id}.webp`;
+  }),
+);
 
-  sections.forEach(sec => observer.observe(sec));
+const service = document.getElementById(
+  "enquiry-service",
+) as HTMLInputElement | null;
+const selectedService = new URLSearchParams(location.search).get("service");
+if (
+  service &&
+  ["Home based nursing", "Mental health"].includes(selectedService || "")
+) {
+  service.value = selectedService!;
 }
-
-// ── Scroll Reveal (IntersectionObserver) ──
-function initScrollReveal(): void {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    },
-    { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
-  );
-
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-}
-
-// ── Animated Counters ──
-function initCounters(): void {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target as HTMLElement;
-          if (el.dataset.counted) return;
-          el.dataset.counted = 'true';
-
-          const end = parseInt(el.dataset.countEnd || '0');
-          const suffix = el.dataset.countSuffix || '';
-          const duration = 2000;
-          const startTime = Date.now();
-
-          const tick = (): void => {
-            const elapsed = Date.now() - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            el.textContent = Math.floor(eased * end) + suffix;
-            if (progress < 1) requestAnimationFrame(tick);
-          };
-          tick();
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  document.querySelectorAll<HTMLElement>('[data-count-end]').forEach(el => observer.observe(el));
-}
-
-// ── Contact Form ──
-function initContactForm(): void {
-  const form = document.getElementById('contact-form') as HTMLFormElement | null;
-  const successMsg = document.getElementById('form-success-msg');
-
-  form?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (successMsg) {
-      successMsg.style.display = 'flex';
-      setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
-    }
-    form.reset();
-  });
-}
-
-// ── Scroll to Top Button ──
-function initScrollToTop(): void {
-  const btn = document.getElementById('scroll-top-btn');
-
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 300) {
-      btn?.classList.add('visible');
-    } else {
-      btn?.classList.remove('visible');
-    }
-  });
-
-  btn?.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-}
-
-// ── Initialize Lucide Icons ──
-function initIcons(): void {
-  const w = window as any;
-  if (w.lucide) {
-    w.lucide.createIcons();
-  }
-}
-
-// ── Boot ──
-initNavbar();
-initSmoothScroll();
-initScrollSpy();
-initScrollReveal();
-initCounters();
-initContactForm();
-initScrollToTop();
-initIcons();

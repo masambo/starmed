@@ -48,16 +48,9 @@
       name="twitter:image"
       content="https://starmednamibia.com/images/aesthetic-injectables.webp"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="minimax.css" />
-    <link rel="stylesheet" href="css/services.css" />
-    <link rel="stylesheet" href="css/service-pages.css" />
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -73,391 +66,234 @@
         "areaServed": { "@type": "Country", "name": "Namibia" }
       }
     </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/editorial.css" />
   </head>
-  <body class="service-page">
-    <nav class="navbar scrolled" id="main-nav">
-      <div class="nav-inner">
-        <div class="nav-left-zone">
-          <a href="index.html" class="nav-logo" id="nav-logo-link">
-            <img
-              src="images/STAR Medical Services logo design.png"
-              alt="Star Medical Services"
-            />
-          </a>
-          <div class="nav-pill-group" id="nav-links-desktop">
-            <a href="index.html#hero" class="nav-pill-link">Home</a>
-            <a href="index.html#about" class="nav-pill-link">About</a>
-            <a
-              href="index.html#services"
-              class="nav-pill-link nav-pill-link--active"
-              >Services</a
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="main-nav">
+      <nav class="shell navigation" aria-label="Main navigation">
+        <a class="brand" href="index.html#hero"
+          ><img
+            src="images/STAR Medical Services logo design.png"
+            width="144"
+            height="78"
+            alt="Star Medical Services"
+        /></a>
+        <div class="nav-links">
+          <a href="index.html#services">Our services</a
+          ><a href="index.html#about">Our story</a
+          ><a href="index.html#locations">Find a clinic</a
+          ><a href="index.html#contact">Get in touch</a>
+        </div>
+        <a
+          class="button button-small nav-book"
+          href="index.html?enquiry=appointment#contact"
+          >Book an appointment
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+        ><button
+          class="menu-toggle"
+          id="hamburger-btn"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="mobile-menu" id="mobile-nav-drawer" hidden>
+          <a href="index.html#services">Our services</a
+          ><a href="index.html#about">Our story</a
+          ><a href="index.html#locations">Find a clinic</a
+          ><a href="index.html#contact">Get in touch</a
+          ><a href="index.html?enquiry=appointment#contact"
+            >Book an appointment
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
             >
-            <a href="uluntu-medicare.html" class="nav-pill-link">Uluntu</a>
-            <a href="index.html#locations" class="nav-pill-link">Locations</a>
-            <a href="index.html#contact" class="nav-pill-link">Contact</a>
-          </div>
+              <path d="M5 12h14M13 6l6 6-6 6" /></svg
+          ></a>
         </div>
-        <div class="nav-right-zone" id="nav-right-section">
-          <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
-            <span></span><span></span><span></span>
-          </button>
+      </nav>
+    </header>
+    <main id="main-content">
+      <section class="detail-hero shell" id="hero">
+        <div>
+          <a class="back-link" href="index.html#services">All services</a>
+          <h1>Aesthetic medicine.<br /><em>Care that’s personal.</em></h1>
+          <p>
+            Injectables, PRP / hair restoration and skin treatments. Start with
+            a personalised consultation.
+          </p>
+          <a class="button" href="index.html?enquiry=aesthetic#contact"
+            >Request a consultation
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6" /></svg
+          ></a>
         </div>
-      </div>
-      <!-- Mobile Drawer -->
-      <div class="mobile-drawer" id="mobile-nav-drawer">
-        <div class="mobile-drawer-inner">
-          <a href="index.html#hero" class="mobile-nav-link">Home</a>
-          <a href="index.html#about" class="mobile-nav-link">About</a>
-          <a
-            href="index.html#services"
-            class="mobile-nav-link mobile-nav-link--active"
-            >Services</a
-          >
-          <a href="uluntu-medicare.html" class="mobile-nav-link">Uluntu</a>
-          <a href="index.html#locations" class="mobile-nav-link">Locations</a>
-          <a href="index.html#contact" class="mobile-nav-link">Contact</a>
-          <a
-            href="index.html?enquiry=aesthetic#contact"
-            class="btn btn-primary mobile-cta"
-            >Book an Aesthetic Consultation</a
-          >
-        </div>
-      </div>
-    </nav>
-    <main>
-      <section
-        class="uluntu-hero-v3 service-photo-hero service-photo-hero--aesthetic"
-        aria-labelledby="service-title"
-      >
-        <div class="uluntu-hero-overlay" aria-hidden="true"></div>
-        <div class="uluntu-hero-v3-inner">
-          <div class="uluntu-hero-content-center">
-            <p class="uluntu-hero-eyebrow">Star Medical Services</p>
-            <h1 class="uluntu-hero-title" id="service-title">
-              Aesthetic <em>Medicine</em>
-            </h1>
-            <p class="uluntu-hero-sub">
-              Injectables, PRP / hair restoration and skin treatments at Star
-              Medical.
-            </p>
-            <div class="uluntu-hero-ctas">
-              <a
-                href="index.html?enquiry=aesthetic#contact"
-                class="btn btn-primary uluntu-cta-primary"
-                >Book an Aesthetic Consultation</a
-              >
-            </div>
-            <p class="uluntu-hero-callnote">
-              Or call us: <a href="tel:+26461300698">061 300 698</a>
-            </p>
-          </div>
+        <div class="detail-hero-image">
+          <img
+            src="images/care-aesthetic-clinic.webp"
+            width="960"
+            height="640"
+            alt="Illustrative aesthetic medicine consultation"
+            fetchpriority="high"
+          />
         </div>
       </section>
-      <section
-        class="service-catalog"
-        id="aesthetic-treatments"
-        aria-labelledby="catalog-title"
-      >
-        <div class="container">
-          <div class="service-catalog-heading">
-            <div class="section-label">Our services</div>
-            <h2 class="section-title" id="catalog-title">
-              Aesthetic treatments
-            </h2>
-            <p class="section-subtitle">
-              Treatment suitability is assessed during your consultation.
-            </p>
-          </div>
-          <div class="service-catalog-grid">
-            <article class="csr-card service-treatment">
+      <section class="section shell" id="aesthetic-treatments">
+        <div class="section-heading">
+          <h2>Explore your options.<br /><em>Find your confidence.</em></h2>
+          <p>Treatment suitability is assessed during your consultation.</p>
+        </div>
+        <div class="care-grid treatment-grid">
+          <article class="care-item">
+            <div class="care-image">
               <img
-                src="images/aesthetic-injectables.webp"
+                src="images/care-aesthetic-clinic.webp"
+                width="960"
+                height="640"
                 alt="Illustrative facial aesthetic assessment"
-                width="1200"
-                height="800"
                 loading="lazy"
               />
-              <div class="service-treatment-caption">
-                <h3 class="csr-card-title">Injectables</h3>
-              </div>
-            </article>
-            <article class="csr-card service-treatment">
+            </div>
+            <h3>Injectables</h3>
+          </article>
+          <article class="care-item">
+            <div class="care-image">
               <img
-                src="images/aesthetic-hair.webp"
+                src="images/aesthetic-hair-clinic.webp"
+                width="960"
+                height="640"
                 alt="Illustrative hair and scalp assessment"
-                width="1200"
-                height="800"
                 loading="lazy"
               />
-              <div class="service-treatment-caption">
-                <h3 class="csr-card-title">PRP / hair restoration</h3>
-              </div>
-            </article>
-            <article class="csr-card service-treatment">
+            </div>
+            <h3>PRP / hair restoration</h3>
+          </article>
+          <article class="care-item">
+            <div class="care-image">
               <img
-                src="images/aesthetic-skin.webp"
+                src="images/aesthetic-skin-clinic.webp"
+                width="960"
+                height="640"
                 alt="Illustrative skin treatment"
-                width="1200"
-                height="800"
                 loading="lazy"
               />
-              <div class="service-treatment-caption">
-                <h3 class="csr-card-title">Skin / aesthetic treatments</h3>
-              </div>
-            </article>
+            </div>
+            <h3>Skin treatments</h3>
+          </article>
+        </div>
+        <p class="image-note">Images are AI-generated illustrations.</p>
+      </section>
+      <section class="closing">
+        <div class="shell">
+          <div>
+            <h2>Here when you need us.</h2>
+            <p>Speak with our team about your next step.</p>
           </div>
-          <p class="service-imagery-note">Images are illustrative.</p>
-          <div class="service-catalog-action" id="aesthetic-consultation">
-            <a
-              href="index.html?enquiry=aesthetic#contact"
-              class="btn btn-primary uluntu-cta-primary"
-              >Book an Aesthetic Consultation</a
+          <a class="button" href="index.html?enquiry=aesthetic#contact"
+            >Request a consultation
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
             >
-            <a class="service-email" href="mailto:info@starmednamibia.com"
-              >info@starmednamibia.com</a
-            >
-          </div>
+              <path d="M5 12h14M13 6l6 6-6 6" /></svg
+          ></a>
         </div>
       </section>
     </main>
-    <footer class="footer" id="footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a
-              href="index.html#hero"
-              class="nav-logo"
-              style="margin-bottom: 24px; display: inline-block"
-            >
-              <img
-                src="images/STAR Medical Services logo design.png"
-                alt="Star Medical Services"
-                style="height: 70px; width: auto"
-              />
-            </a>
-            <p>
-              Affordable, accessible healthcare for every Namibian, because
-              everyone deserves to be seen, heard, and cared for.
-            </p>
-            <div
-              style="
-                display: flex;
-                gap: 16px;
-                margin-top: 24px;
-                flex-wrap: wrap;
-                align-items: center;
-              "
-            >
-              <!-- Facebook -->
-              <a
-                href="https://www.facebook.com/share/1BcTKPufBF/?mibextid=wwXIfr"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                style="display: inline-flex; transition: opacity 0.2s"
-                onmouseover="this.style.opacity = '0.7'"
-                onmouseout="this.style.opacity = '1'"
-              >
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="rgb(146,208,80)"
-                  style="display: block"
-                >
-                  <path
-                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
-                  />
-                </svg>
-              </a>
-              <!-- Instagram -->
-              <a
-                href="https://www.instagram.com/star_medical_services?igsh=czBoNGoxMTlpbzc="
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                style="display: inline-flex; transition: opacity 0.2s"
-                onmouseover="this.style.opacity = '0.7'"
-                onmouseout="this.style.opacity = '1'"
-              >
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="rgb(146,208,80)"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  style="display: block"
-                >
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                </svg>
-              </a>
-              <!-- LinkedIn -->
-              <a
-                href="https://www.linkedin.com/company/star-medical-services-namibia/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                style="display: inline-flex; transition: opacity 0.2s"
-                onmouseover="this.style.opacity = '0.7'"
-                onmouseout="this.style.opacity = '1'"
-              >
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="rgb(146,208,80)"
-                  style="display: block"
-                >
-                  <path
-                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                  />
-                  <rect x="2" y="9" width="4" height="12" />
-                  <circle cx="4" cy="4" r="2" />
-                </svg>
-              </a>
-              <!-- X / Twitter -->
-              <a
-                href="https://x.com/starmednam?s=11"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="X (Twitter)"
-                style="display: inline-flex; transition: opacity 0.2s"
-                onmouseover="this.style.opacity = '0.7'"
-                onmouseout="this.style.opacity = '1'"
-              >
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="rgb(146,208,80)"
-                  style="display: block"
-                >
-                  <path
-                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div>
-            <h4>Quick Links</h4>
-            <div class="footer-links">
-              <a href="index.html#hero">Home</a>
-              <a href="index.html#about">About Us</a>
-              <a href="index.html#services">Services</a
-              ><a href="occupational-medicine.html"
-                >Occupational Medicine &amp; Corporate Wellness</a
-              ><a href="aesthetic-medicine.html">Aesthetic Medicine</a>
-              <a href="uluntu-medicare.html">Uluntu Medicare</a>
-              <a href="index.html#locations">Locations</a>
-              <a href="index.html#testimonials">Testimonials</a>
-              <a href="index.html#contact">Contact</a>
-            </div>
-          </div>
-
-          <div>
-            <h4>Our Branches</h4>
-            <div class="footer-links">
-              <a href="index.html#locations">Ausspannplatz</a>
-              <a href="index.html#locations">Katutura</a>
-              <a href="index.html#locations">Greenwell</a>
-              <a href="index.html#locations">Ongwediva</a>
-              <a href="index.html#locations">Oshakati</a>
-              <span style="opacity: 0.4; font-size: 0.875rem"
-                >Ondangwa (Coming Soon)</span
-              >
-              <span style="opacity: 0.4; font-size: 0.875rem"
-                >Coastal (Coming Soon)</span
-              >
-            </div>
-          </div>
-
-          <div>
-            <h4>Contact Us</h4>
-            <div class="footer-contact-item">
-              <i data-lucide="phone" style="width: 16px; height: 16px"></i>
-              <div>
-                <a href="tel:+26461300698">061 300698</a> |
-                <a href="tel:+264816986923">081 698 6923</a>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                style="color: #25d366"
-              >
-                <path
-                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
-                />
-              </svg>
-              <div>
-                <a
-                  href="https://wa.me/264812149941"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >081 214 9941</a
-                >
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <i data-lucide="mail" style="width: 16px; height: 16px"></i>
-              <div>
-                <a href="mailto:info@starmednamibia.com"
-                  >info@starmednamibia.com</a
-                >
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <i data-lucide="map-pin" style="width: 16px; height: 16px"></i>
-              <div>34 Independence Ave, Ausspannplatz, Windhoek</div>
-            </div>
-          </div>
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <div>
+          <a class="brand" href="index.html#hero"
+            ><img
+              src="images/STAR Medical Services logo design.png"
+              width="144"
+              height="78"
+              alt="Star Medical Services"
+          /></a>
+          <p>The People's Practice.<br />Care that puts you first.</p>
         </div>
-
-        <div class="footer-bottom">
-          <p>&copy; 2026 Star Medical Services. All rights reserved.</p>
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html#services">Our services</a
+          ><a href="uluntu-medicare.html">Uluntu Medicare</a
+          ><a href="index.html#locations">Our clinics</a>
+        </div>
+        <div>
+          <h3>Let's talk</h3>
+          <a href="tel:+26461300698">061 300 698</a
+          ><a href="mailto:info@starmednamibia.com">info@starmednamibia.com</a
+          ><a href="index.html#contact">Appointments &amp; enquiries</a>
+        </div>
+        <div>
+          <h3>Follow along</h3>
           <a
-            href="https://azertech.com.na"
+            href="https://www.facebook.com/share/1BcTKPufBF/?mibextid=wwXIfr"
             target="_blank"
             rel="noopener noreferrer"
-            class="footer-tagline"
-            style="
-              display: inline-flex;
-              align-items: center;
-              gap: 8px;
-              text-decoration: none;
-              opacity: 0.75;
-              transition: opacity 0.2s;
-            "
-            onmouseover="this.style.opacity = '1'"
-            onmouseout="this.style.opacity = '0.75'"
+            >Facebook</a
+          ><a
+            href="https://www.instagram.com/star_medical_services?igsh=czBoNGoxMTlpbzc="
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          ><a
+            href="https://www.linkedin.com/company/star-medical-services-namibia/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          ><a
+            href="https://x.com/starmednam?s=11"
+            target="_blank"
+            rel="noopener noreferrer"
+            >X</a
           >
-            <img
-              src="images/Azertech_logo.png"
-              alt="Azertech"
-              style="
-                height: 22px;
-                width: auto;
-                object-fit: contain;
-                filter: brightness(0) invert(1);
-                opacity: 0.9;
-              "
-            />
-            <span style="font-size: 0.8rem">Developed by Azertech</span>
-          </a>
         </div>
       </div>
+      <div class="shell footer-bottom">
+        <span>© 2026 Star Medical Services</span
+        ><span>Rooted in Namibia. Here for you.</span>
+      </div>
     </footer>
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-    <script type="module" src="dist/uluntu.js"></script>
+    <script type="module" src="dist/main.js"></script>
+  <a
+      href="https://wa.me/264812149941"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-float"
+      aria-label="Chat with us on WhatsApp"
+    >
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+      <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
   </body>
 </html>

@@ -24,3 +24,13 @@ The old subscription application endpoint returns HTTP 410. The old application 
 Vercel uses clean URLs and runs `npm run build` to generate `dist/`. `_redirects` includes the static routes for Netlify; email APIs require the Vercel runtime.
 
 Generated aesthetic assets and their prompts are documented in `images/GENERATED-ASSETS.md`. All assets used by the pages are stored locally.
+
+## Visual design
+
+The homepage and service pages share `css/editorial.css`: the existing blue and green identity, Playfair Display headings, DM Sans body text, generous spacing and restrained motion. The homepage contains all six services with coordinated AI photographs. The original team and founder photographs remain in use; the team image has an optimised WebP copy.
+
+The facilities gallery and random image shuffler have been removed. Locations use an accessible branch accordion with an enhanced photograph for each practice, plus addresses, telephone links and map directions. Without JavaScript, each branch's contact details still open normally. The founder's longer story, medical aid information and Uluntu FAQs use native expandable details.
+
+`ts/main.ts` handles the mobile navigation, clinic photo selection and image reveals. Animations respect reduced-motion settings, and page content stays visible without JavaScript. The enquiry backend, recipient routing and consent requirements are unchanged.
+
+A floating WhatsApp contact button is available on all four pages and links to the original practice number, +264 81 214 9941. It works without JavaScript and includes keyboard focus, a hover/focus label and mobile safe-area spacing.

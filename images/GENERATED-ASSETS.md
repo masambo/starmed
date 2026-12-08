@@ -1,5 +1,49 @@
 # Generated website assets
 
+## December 2026 visual refresh
+
+### Clinical setting correction
+
+The initial consultation pictures were replaced after review because the domestic furniture and soft styling did not clearly communicate a working clinic. The new images use the real examination-room photograph `2026 (17).jpg` as an environment reference: practical tiled floors, medical examination couches with disposable covers, blue clinical privacy screens, supply trolleys and functional consultation furniture. These remain AI-generated illustrations, not photographs of actual Star Medical clinicians or procedures.
+
+The generation brief calls for candid documentary photography with a 35mm eye-level view, neutral clinic lighting, realistic unretouched faces and uniforms, recognisable equipment, and room around each person's head. It excludes lounge furniture, plants, woven baskets, domestic curtains, spa styling, dramatic lighting and excessive background blur. The full landscape frames remain visible on the service pages.
+
+| Replacement asset | Scene |
+| --- | --- |
+| `care-primary-clinic.webp` | Doctor listening to a child's chest on a blue examination couch, parent nearby, diagnostic set and clinical supplies visible. |
+| `care-occupational-clinic.webp` | Occupational doctor checking a worker's blood pressure in an examination room with a medical couch, measuring scale and instruments. |
+| `care-aesthetic-clinic.webp` | Aesthetic physician assessing a patient's face on a medical treatment couch, with examination light and sterile supplies. |
+| `care-mental-clinic.webp` | Private mental-health consultation with upright clinical office chairs, practical desk and a confidential file, without living-room furnishings. |
+| `aesthetic-hair-clinic.webp` | Clinician assessing a patient's scalp with a dermatoscope, clinical examination equipment and medical trolley visible. |
+| `aesthetic-skin-clinic.webp` | Clinician applying topical treatment on a medical couch, with a disposable hair cap, examination light and clinical supply trolley. |
+
+Website copies are 1200 pixels wide, WebP quality 0.90. Original generated PNGs remain in the Codex generated-images folder. Earlier images below are retained for provenance; current HTML references the clinical replacement assets. Uluntu continues to use the original card artwork.
+
+### Initial image set (superseded for clinic consultations)
+
+The built-in imagegen tool generated six separate coordinated service photographs. These are illustrative scenes, not actual Star Medical staff or patients. Final WebP copies are 1200 pixels wide, encoded at quality 0.88; original generated PNGs remain in the Codex generated-images folder.
+
+Shared prompt direction: premium photorealistic editorial healthcare photography for Star Medical Namibia, landscape 3:2. Natural Southern African daylight, restrained warm whites, medical navy and soft green, realistic skin pores and fabric, 50mm lens, authentic contemporary clinic rather than a luxury setting. Room around subjects for responsive cropping. No text, logos, watermarks, UI, medical claims or exaggerated retouching.
+
+| Asset                    | Scene prompt                                                                                                                                                                         |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `care-primary.webp`      | Black Namibian female doctor in a white coat and navy blouse listening warmly to a mother and school-aged daughter. Sunlit consultation room, warm white walls and sage curtain.     |
+| `care-occupational.webp` | Black Namibian employee in navy workwear consulting a female occupational health doctor. White construction helmet and closed clipboard on the desk; bright modest clinic.           |
+| `care-aesthetic.webp`    | Black Namibian woman having a calm skin consultation, a female clinician in navy scrubs gently assessing her cheek with a clean blue-gloved hand. Natural skin texture and daylight. |
+| `care-uluntu.webp`       | Black Namibian grandmother in sage talking comfortably with a young female doctor in a white coat. Dignified accessible community healthcare in a warm-white clinic.                 |
+| `care-nursing.webp`      | Black Namibian nurse in navy checking an older woman's blood pressure at home. Correct upper-arm cuff, natural posture, beige linen and a soft green plant.                          |
+| `care-mental.webp`       | Black Namibian counsellor in sage listening to an adult woman in neutral clothing. Relaxed conversational posture, quiet room, sheer curtain and morning light.                      |
+
+### Practice photograph enhancements
+
+The Uluntu service tile, homepage feature and dedicated Uluntu page now use `uluntu-cards.webp`, an optimised copy of the existing `Uluntuhero.png` card artwork (1376 × 768, WebP quality 0.90). The generated consultation photograph is retained as an unused asset.
+
+`clinic-ausspannplatz.webp`, `clinic-katutura.webp`, `clinic-greenwell.webp`, `clinic-ongwediva.webp` and `clinic-oshakati.webp` were created with imagegen using the corresponding existing practice photograph as the edit target. The original `Starmed-Ondangwa.jpg` is the Ongwediva image already used by the previous website; the branch identification has been preserved.
+
+Enhancement prompt: preserve the actual architecture, storefronts, colours, signage and readable lettering, windows, doors, fences, air conditioners, street, people and cars. Change photographic qualities only: correct white balance, gently lift shadows, tame highlights, recover clarity, reduce haze and noise, and subtly correct perspective. Natural Namibian daylight, neutral colour and believable architectural photography. Do not redesign the clinic, add branding or landscaping, remove neighbours, or invent signs. Output retains landscape framing. Website copies are 1400 pixels wide, WebP quality 0.88. The original photographs remain in the repository. The page labels these as AI-enhanced photographs.
+
+`team-editorial.webp` is a 2000-pixel, WebP quality 0.88 copy of the original `starmedgroupphoto.jpg`, with no generative changes. The team and founder remain real photographs. No gallery is displayed.
+
 ## occupational-hero.webp
 
 Generated with the built-in imagegen tool for the Occupational Medicine page's full-width hero, matching the Uluntu page layout. The generated photo was saved to `images/occupational-hero.webp` and optimised for the website. The original PNG remains in the Codex generated-images folder.
